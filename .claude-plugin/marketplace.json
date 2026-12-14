@@ -1,0 +1,5 @@
+{
+  "name": "claude-mod-ui-library",
+  "owner": { "name": "Alicia Moses" },
+  "plugins": [{ "name": "preview-ui-library", "source": "./", "description": "Shows every component in the UI library in a pane" }]
+}
